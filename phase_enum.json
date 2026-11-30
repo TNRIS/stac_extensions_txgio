@@ -1,0 +1,15 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "https://data.tnris.org/schema.json",
+    "title": "Phase",
+    "description": "An array of phases this collection may belong to.",
+    "type": "array",
+    "items": {
+        "type": "string",
+        "enum": [
+            "Historic",
+            "Archived",
+            "General"
+        ]
+    }
+}

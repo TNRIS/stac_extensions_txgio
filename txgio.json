@@ -195,6 +195,9 @@
                         "frame_size"
                     ],
                     "additionalProperties": false
+                },
+                "txgio:phase": {
+                    "$ref": "phase_enum.json"
                 }
             }
         }
