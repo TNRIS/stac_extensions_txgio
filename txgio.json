@@ -13,7 +13,6 @@
         "txgio": {
             "required": [
                 "txgio:categories",
-                "txgio:spatial_reference",
                 "txgio:s_three_bucket_key",
                 "txgio:public",
                 "txgio:availability",
@@ -196,8 +195,25 @@
                     ],
                     "additionalProperties": false
                 },
-                "txgio:phase": {
-                    "$ref": "phase_enum.json"
+                "txgio:print_type": {
+                    "type": "string",
+                    "description": "Print type."
+                },
+                "txgio:frame_size": {
+                    "type": "string",
+                    "description": "Frame size."
+                },
+                "txgio:number_of_frames": {
+                    "type": "string",
+                    "description": "Number of frames."
+                },
+                "txgio:coverage": {
+                    "type": "string",
+                    "description": "Coverage."
+                },
+                "txgio:internal_notes": {
+                    "type": "string",
+                    "description": "Internal Notes."
                 }
             }
         }
