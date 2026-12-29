@@ -103,10 +103,9 @@
                     "title": "Public/Publish",
                     "type": "boolean"
                 },
+
                 "txgio:availability": {
-                    "title": "Availability",
-                    "description": "Availability of this collection.",
-                    "type": "boolean"
+                    "$ref": "availability_enum.json"
                 },
                 "txgio:banner_text": {
                     "title": "Banner Text",

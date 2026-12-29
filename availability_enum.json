@@ -1,0 +1,15 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "https://data.tnris.org/schema.json",
+    "title": "Categories",
+    "description": "An array of availability status' this collection belongs to.",
+    "type": "array",
+    "items": {
+        "type": "string",
+        "enum": [
+            "Order_Only",
+            "Download",
+            "External_Link"
+        ]
+    }
+}
